@@ -31,7 +31,7 @@ Please, be sure to use the full path to the `sourcename` directory, instead of t
 
 This command should generate several files inside the folder. These files hold instructions to name files and directories, and to generate BIDS sidecar files containing metadata for the dataset. Follow the instructions below to avoid metadata and naming issues.
 
-## dealing with _bidskit_ metadata generation
+### Dealing with _bidskit_ metadata generation
 
 BLABLABLA
 
