@@ -27,7 +27,7 @@ To use _bidskit_ to convert the data in outputted by the `adni_to_bidskit.py` sc
 
 `$ docker run -it -v [full-path-to-sourcename-dir]:/dataset jmtyszka/bidskit bidskit -d /dataset`
 
-Please, be sure to use the full path to the `sourcename` directory, instead of the relative path.
+Please, be sure to use the full path to the `sourcename` directory, instead of the relative path. Do not rename the `sourcename` directory, as it is a _bidskit_ requirement.
 
 This command should generate several files inside the folder. These files hold instructions to name files and directories, and to generate BIDS sidecar files containing metadata for the dataset. Follow the instructions below to avoid metadata and naming issues.
 
