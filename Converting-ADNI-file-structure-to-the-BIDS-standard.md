@@ -13,11 +13,33 @@ To use the script, clone the repository and execute the code below:
 Here, the argument `-d` receives the _ADNI-MRI file structure_ compliant dataset root path.
 The output is a `sourcename` directory, which can be used as input for _bidskit_ to perform the conversion to the BIDS standard.
 
-# _bidskit_ installation, configuration and usage
+# _bidskit_ installation
 
 In order to easily install and configure _bidskit_, Docker is used. [Install Docker by following the original documentation](https://docs.docker.com/engine/install/).
 
 A Docker image is made available by the _bidskit_ creator. Executing the code below installs the latest image with _bidskit_ ready for use.
 
 `$ docker pull jmtyszka/bidskit`
+
+# _bidskit_ usage
+
+To use _bidskit_ to convert the data in outputted by the `adni_to_bidskit.py` script to the BIDS standard, move the `sourcename` directory generated to an empty folder and execute the command below from it:
+
+`$ docker run -it -v [full-path-to-sourcename-dir]:/dataset jmtyszka/bidskit bidskit -d /dataset`
+
+Please, be sure to use the full path to the `sourcename` directory, instead of the relative path.
+
+This command should generate several files inside the folder. These files hold instructions to name files and directories, and to generate BIDS sidecar files containing metadata for the dataset. Follow the instructions below to avoid metadata and naming issues.
+
+# dealing with _bidskit_ metadata generation
+
+BLABLABLA
+
+Once done, execute again the following command:
+
+`$ docker run -it -v [full-path-to-sourcename-dir]:/dataset jmtyszka/bidskit bidskit -d /dataset`
+
+This time, the `derivatives` folder will contain data in the BIDS pattern ready to be inputted to BIDS tools. Notice that BIDS validator is used to verify if the data produced is indeed BIDS compliant. If the data produced is not compatible with BIDS, review the steps above. Please, be sure to document further instructions or issues that may arise from following the steps in this report.
+
+
 
