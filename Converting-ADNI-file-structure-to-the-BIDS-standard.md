@@ -10,7 +10,7 @@ To use the script, clone the repository and execute the code below:
 
 `$ python3 adni_to_bidskit.py -d <path-to-the-ADNI-dataset-downloaded>`
 
-Here, the argument `-d` receives the _ADNI-MRI file structure_ compliant dataset root path.
+Here, the argument `-d` receives the _ADNI-MRI file structure_ dataset root path.
 The output is a `sourcename` directory, which can be used as input for _bidskit_ to perform the conversion to the BIDS standard.
 
 ## _bidskit_ installation
