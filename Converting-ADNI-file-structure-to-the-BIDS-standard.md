@@ -1,6 +1,6 @@
 Downloaded ADNI's MRI data follows a specific organisation, which we will call _ADNI-MRI file structure_. To use BIDS tools, such as fMRI and other pre-processing tools, this data needs to be converted to the BIDS standard. This report explains the several steps needed to perform this task.
 
-# Converting ADNI file structure to BIDSkit input file structure
+## Converting ADNI file structure to _bidskit_ input file structure
 
 To convert data in the ADNI file structure to the BIDS file structure in order to use BIDS tools, _bidskit_ is used. But in order to use _bidskit_, data must be inputted in a specific format, as specified in [bidskit's documentation](https://github.com/jmtyszka/bidskit).
 
@@ -13,7 +13,7 @@ To use the script, clone the repository and execute the code below:
 Here, the argument `-d` receives the _ADNI-MRI file structure_ compliant dataset root path.
 The output is a `sourcename` directory, which can be used as input for _bidskit_ to perform the conversion to the BIDS standard.
 
-# _bidskit_ installation
+## _bidskit_ installation
 
 In order to easily install and configure _bidskit_, Docker is used. [Install Docker by following the original documentation](https://docs.docker.com/engine/install/).
 
@@ -21,7 +21,7 @@ A Docker image is made available by the _bidskit_ creator. Executing the code be
 
 `$ docker pull jmtyszka/bidskit`
 
-# _bidskit_ usage
+## _bidskit_ usage
 
 To use _bidskit_ to convert the data in outputted by the `adni_to_bidskit.py` script to the BIDS standard, move the `sourcename` directory generated to an empty folder and execute the command below from it:
 
@@ -31,7 +31,7 @@ Please, be sure to use the full path to the `sourcename` directory, instead of t
 
 This command should generate several files inside the folder. These files hold instructions to name files and directories, and to generate BIDS sidecar files containing metadata for the dataset. Follow the instructions below to avoid metadata and naming issues.
 
-# dealing with _bidskit_ metadata generation
+## dealing with _bidskit_ metadata generation
 
 BLABLABLA
 
