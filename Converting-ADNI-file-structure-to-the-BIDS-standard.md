@@ -13,4 +13,6 @@ To use the script, clone the repository and execute the code below:
 Here, the argument `-d` receives the _ADNI-MRI file structure_ compliant dataset root path.
 The output is a `sourcename` directory, which can be used as input for _bidskit_ to perform the conversion to the BIDS standard.
 
-# _bidskit_ installation
+# _bidskit_ installation, configuration and usage
+
+In order to easily install and configure _bidskit_, Docker is used. <button>Install Docker by following the original documentation</button>.
