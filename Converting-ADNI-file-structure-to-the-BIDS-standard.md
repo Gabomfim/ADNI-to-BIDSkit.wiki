@@ -39,7 +39,7 @@ Once done, execute again the following command:
 
 `$ docker run -it -v [full-path-to-sourcename-dir]:/dataset jmtyszka/bidskit bidskit -d /dataset`
 
-This time, the `derivatives` folder will contain data in the BIDS pattern ready to be inputted to BIDS tools. Notice that BIDS validator is used to verify if the data produced is indeed BIDS compliant. If the data produced is not compatible with BIDS, review the steps above. Please, be sure to document further instructions or issues that may arise from following the steps in this report.
+This time, the `derivatives` folder will contain data in the BIDS pattern ready to be inputted to BIDS tools. Notice that BIDS validator is used to verify if the data produced is indeed BIDS compliant. If the data produced is not compatible with BIDS, review the steps above. Please, be sure to document further instructions or issues that may arise from following the steps in this tutorial.
 
 
 
