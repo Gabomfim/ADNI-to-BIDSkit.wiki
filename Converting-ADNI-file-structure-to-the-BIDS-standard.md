@@ -2,7 +2,7 @@ Downloaded ADNI's MRI data follows a specific organisation, which we will call _
 
 ## Converting ADNI file structure to _bidskit_ input file structure
 
-To convert data in the ADNI file structure to the BIDS file structure in order to use BIDS tools, _bidskit_ is used. But in order to use _bidskit_, data must be inputted in a specific format, as specified in [bidskit's documentation](https://github.com/jmtyszka/bidskit).
+To convert data in the ADNI file structure to the BIDS file structure, _bidskit_ is used. But in order to use _bidskit_, data must be inputted in a specific format, as specified in [_bidskit_'s documentation](https://github.com/jmtyszka/bidskit).
 
 For that purpose, the [adni_to_bidskit.py](https://github.com/Gabomfim/ADNI-to-BIDSkit/blob/main/adni_to_bidskit.py) script was created. The script receives the root folder of a dataset following the ADNI file structure and outputs a new _bidskit_ compliant dataset organized inside a `sourcename` directory.
 
