@@ -1,1 +1,0 @@
-Please, be sure to document further instructions or issues that may arise from following the steps in this tutorial.
