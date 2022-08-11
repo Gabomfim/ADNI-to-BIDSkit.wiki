@@ -23,11 +23,11 @@ A Docker image is made available by the _bidskit_ creator. Executing the code be
 
 ## _bidskit_ usage
 
-To use _bidskit_ to convert the data in outputted by the `adni_to_bidskit.py` script to the BIDS standard, move the `sourcename` directory generated to an empty folder and execute the command below from it:
+To use _bidskit_ to convert the data in outputted by the `adni_to_bidskit.py` script to the BIDS standard, move the `sourcename` directory generated to an empty folder, which we will call `wrapper-dir`, and execute the command below from it:
 
-`$ docker run -it -v [full-path-to-folder-containing-sourcename-dir]:/dataset jmtyszka/bidskit bidskit -d /dataset`
+`$ docker run -it -v [full-path-to-wrapper-dir]:/dataset jmtyszka/bidskit bidskit -d /dataset`
 
-Please, be sure to use the full path to the folder containing the `sourcename` directory, instead of the relative path. Do not rename the `sourcename` directory, as it is a _bidskit_ requirement.
+Please, be sure to use the full path to `wrapper-dir`, instead of the relative path. Do not rename the `sourcename` directory, as it is a _bidskit_ requirement.
 
 This command should generate several files inside the folder. These files hold instructions to name files and directories, and to generate BIDS sidecar files containing metadata for the dataset. Follow the instructions below to avoid metadata and naming issues.
 
@@ -37,6 +37,6 @@ BLABLABLA
 
 Once done, execute again the following command:
 
-`$ docker run -it -v [full-path-to-sourcename-dir]:/dataset jmtyszka/bidskit bidskit -d /dataset`
+`$ docker run -it -v [full-path-to-wrapper-dir]:/dataset jmtyszka/bidskit bidskit -d /dataset`
 
-This time, the `derivatives` folder will contain data in the BIDS standard. Notice that BIDS validator is used to verify if the data produced is indeed BIDS compliant. If the data produced is not compatible with BIDS, review the steps above.
+The conversion may take a while. This time, once the execution finishes, `wrapper-dir` will be a BIDS compliant dataset. Notice that BIDS validator is used to verify if `wrapper-die` indeed follows the BIDS standard. If the data produced is not compatible with BIDS, review the steps above.
