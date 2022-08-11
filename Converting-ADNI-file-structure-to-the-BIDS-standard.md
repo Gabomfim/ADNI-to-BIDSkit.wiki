@@ -31,7 +31,7 @@ Please, be sure to use the full path to `wrapper-dir`, instead of the relative p
 
 This command should generate several files inside the folder. These files hold instructions to name files and directories, and to generate BIDS sidecar files containing metadata for the dataset. You can follow the [ _bidskit_ instructions](https://github.com/jmtyszka/bidskit/blob/master/docs/QuickStart.md) to edit these files properly.
 
-**This step is optional**, as _bidskit_ already sets placeholders for required values. To understand metadata required by the BIDS standard, access [BIDS starter kit](https://bids-standard.github.io/bids-starter-kit/folders_and_files/metadata.html).
+**This step is optional**, as _bidskit_ already sets placeholders for required values. To understand metadata required by the BIDS standard, access the [BIDS starter kit](https://bids-standard.github.io/bids-starter-kit/folders_and_files/metadata.html).
 
 Once done, execute again the following command:
 
