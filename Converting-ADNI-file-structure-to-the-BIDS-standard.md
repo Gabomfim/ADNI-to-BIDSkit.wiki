@@ -39,4 +39,4 @@ Once done, execute again the following command:
 
 `$ docker run -it -v [full-path-to-wrapper-dir]:/dataset jmtyszka/bidskit bidskit -d /dataset`
 
-The conversion may take a while. This time, once the execution finishes, `wrapper-dir` will be a BIDS compliant dataset. Notice that BIDS validator is used to verify if `wrapper-die` indeed follows the BIDS standard. If the data produced is not compatible with BIDS, review the steps above.
+The conversion may take a while. This time, once the execution finishes, `wrapper-dir` will be a BIDS compliant dataset. Notice that BIDS validator is used to verify if `wrapper-dir` indeed follows the BIDS standard. If the data produced is not compatible with BIDS, review the steps above.
