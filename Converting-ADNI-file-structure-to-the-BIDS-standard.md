@@ -29,11 +29,7 @@ To use _bidskit_ to convert the data in outputted by the `adni_to_bidskit.py` sc
 
 Please, be sure to use the full path to `wrapper-dir`, instead of the relative path. Do not rename the `sourcename` directory, as it is a _bidskit_ requirement.
 
-This command should generate several files inside the folder. These files hold instructions to name files and directories, and to generate BIDS sidecar files containing metadata for the dataset. Follow the instructions below to avoid metadata and naming issues.
-
-### Dealing with _bidskit_ metadata generation
-
-You can follow the [ _bidskit_ instructions](https://github.com/jmtyszka/bidskit/blob/master/docs/QuickStart.md) to edit metadata associated with the BIDS standard.
+This command should generate several files inside the folder. These files hold instructions to name files and directories, and to generate BIDS sidecar files containing metadata for the dataset. You can follow the [ _bidskit_ instructions](https://github.com/jmtyszka/bidskit/blob/master/docs/QuickStart.md) to edit metadata associated with the BIDS standard.
 
 Once done, execute again the following command:
 
