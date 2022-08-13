@@ -1,0 +1,1 @@
+docker run -it -v /Users/silvs/Documents/unicamp/Recod/Tools/downloaded/dcm2bids:/dataset unfmontreal/dcm2bids dcm2bids_scaffold -o dataset
